@@ -6,10 +6,13 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B0B0D">
 <title>SYNQ: AI automation, landing page, ads and UGC for $1,947 a month</title>
-<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), a section introducing Q, the AI agent, with an animated caped robot that flies across a night city scene with a moon, a ticking clock and live call counters, calling leads, a four-step card, an AI command center with an animated neural network and a streaming automation log, a glowing perspective grid behind the hero, futuristic icon tiles with spinning light rings, results numbers that count up, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
+<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), an animated sliding network of five cities with live local times, a section introducing Q, the AI agent, with an animated caped robot that flies across a night city scene with a moon, a ticking clock and live call counters, calling leads, a four-step card, an AI command center with an animated neural network and a streaming automation log, a glowing perspective grid behind the hero, futuristic icon tiles with spinning light rings, results numbers that count up, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
 <meta name="description" content="One package for US businesses: AI automation setup, a CRO-optimized landing page, paid ads on one platform and UGC creatives for your first month. $1,947 a month. Led by Sarosh Waiz: 20+ years, $200M+ ad spend managed.">
 <meta property="og:title" content="AI automation + ads + landing page + UGC for $1,947/month | SYNQ">
 <meta property="og:description" content="One done-for-you growth package for US businesses. UGC creatives included in month one.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -62,6 +65,10 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .btn:not(.gbtn):not(.alt):hover::before{animation-duration:1.4s}
 @media(max-width:600px){
 .band{padding:56px 0}
+.fd .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fd .st div{min-width:0}.fd .st div:last-child{grid-column:1/-1}
+.fd .st b{font-size:24px}
+.nc{min-width:220px;padding:12px 14px 12px 12px}.nt{animation-duration:24s}
+.live2{flex-basis:100%}
 .hero h1{font-size:clamp(36px,10.5vw,44px)}
 .hero p{margin:16px 0 22px;font-size:17px}
 .hero .reas{font-size:13px;text-align:center}
@@ -119,7 +126,7 @@ h2{font-size:clamp(28px,8vw,36px)}
 .fig canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:pan-y}
 .hint{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-size:12px;color:var(--mut);opacity:.7;white-space:nowrap;pointer-events:none;transition:opacity .4s}
 .fig.on .hint{opacity:0}
-@media(hover:none){.hint{display:none}}
+@media(hover:none),(max-width:860px){.hint{display:none}}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:36px}.fig{order:-1;height:150px;margin:-8px -18px 0}}
 </style>
 <section class="hero"><div class="w">
@@ -220,10 +227,10 @@ h2{font-size:clamp(28px,8vw,36px)}
 @keyframes twinkle{to{opacity:.25}}
 .moon{position:absolute;top:22px;left:50%;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFFFFF,#E4E4E8 60%,#B8B8C0);box-shadow:0 0 30px rgba(255,255,255,.35),0 0 80px rgba(255,255,255,.12)}
 .moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 70% 60%,rgba(0,0,0,.12) 0 6px,transparent 7px),radial-gradient(circle at 40% 70%,rgba(0,0,0,.1) 0 4px,transparent 5px)}
-.city{position:absolute;left:0;right:0;bottom:46px;width:100%;height:120px;pointer-events:none}
-.city .bld{fill:#1A1A1E;opacity:.9}
-.city .win{fill:#FFD27A;opacity:.15}
-.city .w1{animation:flick 3.1s infinite}.city .w2{animation:flick 4.7s infinite .8s}.city .w3{animation:flick 5.3s infinite 1.6s}.city .w4{animation:flick 6.1s infinite .3s}.city .w5{opacity:.55}
+.skyline{position:absolute;left:0;right:0;bottom:46px;width:100%;height:120px;pointer-events:none}
+.skyline .bld{fill:#1A1A1E;opacity:.9}
+.skyline .win{fill:#FFD27A;opacity:.15}
+.skyline .w1{animation:flick 3.1s infinite}.skyline .w2{animation:flick 4.7s infinite .8s}.skyline .w3{animation:flick 5.3s infinite 1.6s}.skyline .w4{animation:flick 6.1s infinite .3s}.skyline .w5{opacity:.55}
 @keyframes flick{0%,40%{opacity:.12}45%,80%{opacity:.75}85%,100%{opacity:.12}}
 .hud{position:absolute;top:16px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none}
 .clock{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1)}
@@ -299,7 +306,7 @@ h2{font-size:clamp(28px,8vw,36px)}
 .bub::after{content:"";position:absolute;top:100%;left:50%;margin-left:-7px;border:7px solid transparent;border-top-color:#FFFFFF}
 .bub.on{opacity:1;transform:translate(-50%,0)}
 .bub.ok{background:#4ADE80;color:#052E16}.bub.ok::after{border-top-color:#4ADE80}
-@media(max-width:600px){.hud{flex-direction:column;align-items:stretch;left:12px;right:12px;top:12px}.clock{align-self:flex-start;padding:8px 12px}.clock b{font-size:17px}.stats{justify-content:space-between}.stats div{min-width:0;padding:5px 8px}.stats b{font-size:17px}.moon{display:none}.city{height:90px;bottom:60px}.beam{bottom:140px}.plus{bottom:140px}.stage{height:420px}.stage .floor{bottom:60px}.qbot{bottom:54px!important}.client{bottom:72px}.stg{font-size:11px;padding:0 14px}.client{width:84px}.client .av{width:44px;height:44px}.qbot{width:92px;height:130px}.bub{min-width:140px;max-width:180px;font-size:12px}}
+@media(max-width:600px){.hud{flex-direction:column;align-items:stretch;left:12px;right:12px;top:12px}.clock{align-self:flex-start;padding:8px 12px}.clock b{font-size:17px}.stats{justify-content:space-between}.stats div{min-width:0;padding:5px 8px}.stats b{font-size:17px}.moon{display:none}.skyline{height:90px;bottom:60px}.beam{bottom:140px}.plus{bottom:140px}.stage{height:420px}.stage .floor{bottom:60px}.qbot{bottom:54px!important}.client{bottom:72px}.stg{font-size:11px;padding:0 14px}.client{width:84px}.client .av{width:44px;height:44px}.qbot{width:92px;height:130px}.bub{min-width:140px;max-width:180px;font-size:12px}}
 .fh{display:grid;gap:8px;margin-bottom:18px}.fh strong{font:700 20px/1.25 "Inter Tight",sans-serif}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#4ADE80}
 .live i{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.18);animation:blink 1.6s infinite}
@@ -321,7 +328,7 @@ h2{font-size:clamp(28px,8vw,36px)}
 
 <div class="stage glass rv" aria-label="Animation: Q, the AI agent, flying to each new lead and booking it instantly">
 <div class="sky" aria-hidden="true"><span class="moon"></span></div>
-<svg class="city" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><g class="bld"><rect x="0" y="62" width="46" height="58" /><rect x="50" y="34" width="34" height="86" /><rect x="88" y="76" width="52" height="44" /><rect x="144" y="16" width="28" height="104" /><rect x="176" y="50" width="60" height="70" /><rect x="240" y="68" width="40" height="52" /><rect x="284" y="24" width="30" height="96" /><rect x="318" y="58" width="58" height="62" /><rect x="380" y="2" width="36" height="118" /><rect x="420" y="72" width="50" height="48" /><rect x="474" y="40" width="32" height="80" /><rect x="510" y="62" width="64" height="58" /><rect x="578" y="20" width="30" height="100" /><rect x="612" y="54" width="48" height="66" /><rect x="664" y="78" width="36" height="42" /><rect x="704" y="30" width="56" height="90" /><rect x="764" y="66" width="30" height="54" /><rect x="798" y="10" width="46" height="110" /><rect x="848" y="60" width="40" height="60" /><rect x="892" y="44" width="58" height="76" /><rect x="954" y="74" width="30" height="46" /><rect x="988" y="24" width="52" height="96" /><rect x="1044" y="56" width="38" height="64" /><rect x="1086" y="70" width="60" height="50" /><rect x="1150" y="32" width="34" height="88" /><rect x="1188" y="62" width="50" height="58" /><rect x="1242" y="16" width="40" height="104" /><rect x="1286" y="58" width="58" height="62" /><rect x="1348" y="40" width="36" height="80" /><rect x="1388" y="70" width="52" height="50" /></g><g><rect class="win w1" x="60" y="52" width="5" height="6" /><rect class="win w2" x="70" y="64" width="5" height="6" /><rect class="win w3" x="156" y="30" width="5" height="6" /><rect class="win w4" x="164" y="44" width="5" height="6" /><rect class="win w5" x="156" y="58" width="5" height="6" /><rect class="win w1" x="192" y="62" width="5" height="6" /><rect class="win w2" x="204" y="74" width="5" height="6" /><rect class="win w3" x="296" y="40" width="5" height="6" /><rect class="win w4" x="304" y="56" width="5" height="6" /><rect class="win w5" x="392" y="16" width="5" height="6" /><rect class="win w1" x="400" y="30" width="5" height="6" /><rect class="win w2" x="392" y="44" width="5" height="6" /><rect class="win w3" x="486" y="54" width="5" height="6" /><rect class="win w4" x="590" y="34" width="5" height="6" /><rect class="win w5" x="598" y="50" width="5" height="6" /><rect class="win w1" x="720" y="46" width="5" height="6" /><rect class="win w2" x="732" y="60" width="5" height="6" /><rect class="win w3" x="812" y="22" width="5" height="6" /><rect class="win w4" x="820" y="38" width="5" height="6" /><rect class="win w5" x="812" y="54" width="5" height="6" /><rect class="win w1" x="1000" y="40" width="5" height="6" /><rect class="win w2" x="1010" y="54" width="5" height="6" /><rect class="win w3" x="1160" y="48" width="5" height="6" /><rect class="win w4" x="1254" y="30" width="5" height="6" /><rect class="win w5" x="1262" y="46" width="5" height="6" /><rect class="win w1" x="1360" y="56" width="5" height="6" /><rect class="win w2" x="530" y="74" width="5" height="6" /><rect class="win w3" x="906" y="58" width="5" height="6" /><rect class="win w4" x="632" y="70" width="5" height="6" /><rect class="win w5" x="336" y="72" width="5" height="6" /></g></svg>
+<svg class="skyline" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><g class="bld"><rect x="0" y="62" width="46" height="58" /><rect x="50" y="34" width="34" height="86" /><rect x="88" y="76" width="52" height="44" /><rect x="144" y="16" width="28" height="104" /><rect x="176" y="50" width="60" height="70" /><rect x="240" y="68" width="40" height="52" /><rect x="284" y="24" width="30" height="96" /><rect x="318" y="58" width="58" height="62" /><rect x="380" y="2" width="36" height="118" /><rect x="420" y="72" width="50" height="48" /><rect x="474" y="40" width="32" height="80" /><rect x="510" y="62" width="64" height="58" /><rect x="578" y="20" width="30" height="100" /><rect x="612" y="54" width="48" height="66" /><rect x="664" y="78" width="36" height="42" /><rect x="704" y="30" width="56" height="90" /><rect x="764" y="66" width="30" height="54" /><rect x="798" y="10" width="46" height="110" /><rect x="848" y="60" width="40" height="60" /><rect x="892" y="44" width="58" height="76" /><rect x="954" y="74" width="30" height="46" /><rect x="988" y="24" width="52" height="96" /><rect x="1044" y="56" width="38" height="64" /><rect x="1086" y="70" width="60" height="50" /><rect x="1150" y="32" width="34" height="88" /><rect x="1188" y="62" width="50" height="58" /><rect x="1242" y="16" width="40" height="104" /><rect x="1286" y="58" width="58" height="62" /><rect x="1348" y="40" width="36" height="80" /><rect x="1388" y="70" width="52" height="50" /></g><g><rect class="win w1" x="60" y="52" width="5" height="6" /><rect class="win w2" x="70" y="64" width="5" height="6" /><rect class="win w3" x="156" y="30" width="5" height="6" /><rect class="win w4" x="164" y="44" width="5" height="6" /><rect class="win w5" x="156" y="58" width="5" height="6" /><rect class="win w1" x="192" y="62" width="5" height="6" /><rect class="win w2" x="204" y="74" width="5" height="6" /><rect class="win w3" x="296" y="40" width="5" height="6" /><rect class="win w4" x="304" y="56" width="5" height="6" /><rect class="win w5" x="392" y="16" width="5" height="6" /><rect class="win w1" x="400" y="30" width="5" height="6" /><rect class="win w2" x="392" y="44" width="5" height="6" /><rect class="win w3" x="486" y="54" width="5" height="6" /><rect class="win w4" x="590" y="34" width="5" height="6" /><rect class="win w5" x="598" y="50" width="5" height="6" /><rect class="win w1" x="720" y="46" width="5" height="6" /><rect class="win w2" x="732" y="60" width="5" height="6" /><rect class="win w3" x="812" y="22" width="5" height="6" /><rect class="win w4" x="820" y="38" width="5" height="6" /><rect class="win w5" x="812" y="54" width="5" height="6" /><rect class="win w1" x="1000" y="40" width="5" height="6" /><rect class="win w2" x="1010" y="54" width="5" height="6" /><rect class="win w3" x="1160" y="48" width="5" height="6" /><rect class="win w4" x="1254" y="30" width="5" height="6" /><rect class="win w5" x="1262" y="46" width="5" height="6" /><rect class="win w1" x="1360" y="56" width="5" height="6" /><rect class="win w2" x="530" y="74" width="5" height="6" /><rect class="win w3" x="906" y="58" width="5" height="6" /><rect class="win w4" x="632" y="70" width="5" height="6" /><rect class="win w5" x="336" y="72" width="5" height="6" /></g></svg>
 <div class="hud" aria-hidden="true">
 <div class="clock"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><div><b id="qclock">2:14 AM</b><small>You're asleep<span class="zz">z z z</span></small></div></div>
 <div class="stats"><div><b id="qcalls">0</b><small>calls tonight</small></div><div><b id="qbooked">0</b><small>booked</small></div><div class="queue"><b id="qqueue">3</b><small>in queue</small><span class="dots"><i></i><i></i><i></i></span></div></div>
@@ -556,7 +563,24 @@ h2{font-size:clamp(28px,8vw,36px)}
 .pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
 .pil div{border-radius:22px;padding:22px}
 .pil b{display:block;font:700 18px/1.2 "Inter Tight",sans-serif;margin-bottom:6px}.pil span{color:var(--mut);font-size:15px}
-.city{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center;font-size:14px;color:var(--mut)}
+.net2{margin-top:30px}
+.nh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.nh b{font:700 18px "Inter Tight",sans-serif}
+.globe{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#3A1214,#0B0B0D);border:1px solid rgba(255,45,54,.45);box-shadow:0 0 18px rgba(255,45,54,.35)}
+.globe svg{width:20px;height:20px;fill:none;stroke:#FF6B72;stroke-width:1.6;animation:spin 10s linear infinite}
+.live2{font-size:13px;color:var(--mut)}
+.nm{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.nt{display:flex;gap:14px;width:max-content;animation:mq 32s linear infinite;padding:6px 0}
+.nm:hover .nt{animation-play-state:paused}
+.nc{display:flex;align-items:center;gap:12px;padding:14px 18px 14px 14px;border-radius:20px;min-width:250px;background:linear-gradient(140deg,rgba(255,255,255,.08),rgba(255,255,255,.02)),rgba(12,12,14,.7);border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);transition:border-color .3s,transform .3s}
+.nc:hover{border-color:rgba(255,45,54,.6);transform:translateY(-3px)}
+.nc b{display:block;font:700 17px/1.2 "Inter Tight",sans-serif}.nc small{display:block;font-size:12px;color:var(--mut)}
+.pin{position:relative;width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,#FF2D36,#9E0F15);box-shadow:0 6px 18px -6px rgba(255,45,54,.8)}
+.pin svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8}
+.pin i{position:absolute;inset:-4px;border-radius:14px;border:2px solid rgba(255,45,54,.6);animation:pinpulse 2s ease-out infinite}
+@keyframes pinpulse{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.tz{margin-left:auto;padding:6px 10px;border-radius:10px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.08);font:700 14px ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.oldcity{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center;font-size:14px;color:var(--mut)}
 .city span{padding:6px 12px;border-radius:999px;font-weight:600;color:var(--ink)}
 @media(max-width:860px){.ab .top2,.pil{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -570,7 +594,10 @@ h2{font-size:clamp(28px,8vw,36px)}
 <div class="glass rv"><b>Creative sparks</b><span>Testing ideas fast and keeping what actually drives growth.</span></div>
 <div class="glass rv"><b>Data discipline</b><span>Using data and AI to measure what works and act on it.</span></div>
 </div>
-<div class="city rv">Our network: <span class="glass">Delaware</span><span class="glass">Toronto</span><span class="glass">Dubai</span><span class="glass">Jeddah</span><span class="glass">Karachi</span></div>
+<div class="net2 rv">
+<div class="nh"><span class="globe" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 4 5.8 4 9s-1.4 6.2-4 9c-2.6-2.8-4-5.8-4-9s1.4-6.2 4-9z"/></svg></span><b>Our network</b><span class="live2">5 cities across 4 time zones, and growing</span></div>
+<div class="nm" aria-label="SYNQ network cities: Delaware, Toronto, Dubai, Jeddah and Karachi"><div class="nt"><div class="nc"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Delaware</b><small>United States</small></div><span class="tz" data-tz="America/New_York">--:--</span></div><div class="nc"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Toronto</b><small>Canada</small></div><span class="tz" data-tz="America/Toronto">--:--</span></div><div class="nc"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Dubai</b><small>United Arab Emirates</small></div><span class="tz" data-tz="Asia/Dubai">--:--</span></div><div class="nc"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Jeddah</b><small>Saudi Arabia</small></div><span class="tz" data-tz="Asia/Riyadh">--:--</span></div><div class="nc"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Karachi</b><small>Pakistan</small></div><span class="tz" data-tz="Asia/Karachi">--:--</span></div><div class="nc" aria-hidden="true"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Delaware</b><small>United States</small></div><span class="tz" data-tz="America/New_York">--:--</span></div><div class="nc" aria-hidden="true"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Toronto</b><small>Canada</small></div><span class="tz" data-tz="America/Toronto">--:--</span></div><div class="nc" aria-hidden="true"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Dubai</b><small>United Arab Emirates</small></div><span class="tz" data-tz="Asia/Dubai">--:--</span></div><div class="nc" aria-hidden="true"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Jeddah</b><small>Saudi Arabia</small></div><span class="tz" data-tz="Asia/Riyadh">--:--</span></div><div class="nc" aria-hidden="true"><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><i></i></span><div><b>Karachi</b><small>Pakistan</small></div><span class="tz" data-tz="Asia/Karachi">--:--</span></div></div></div>
+</div>
 
 </div></section>
 
@@ -587,6 +614,7 @@ h2{font-size:clamp(28px,8vw,36px)}
 .fd .st div{border-radius:18px;padding:14px 18px;min-width:150px}
 .fd .st b{display:block;font:800 30px/1 "Inter Tight",sans-serif;color:#FFFFFF}.fd .st span{font-size:14px;color:var(--mut)}
 @media(max-width:860px){.fd{grid-template-columns:minmax(0,1fr)}.fd .pic{max-width:320px}}
+@media(max-width:600px){.fd .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fd .st div{min-width:0}.fd .st div:last-child{grid-column:1/-1}.fd .st b{font-size:24px}.fd .li .btn{width:100%}}
 </style>
 <section class="band fo" id="founder"><div class="w">
 <h2 class="rv" style="margin-bottom:28px">Meet the <b>founder.</b></h2>
@@ -881,6 +909,11 @@ footer a{color:var(--mut)}footer nav{display:flex;gap:18px;flex-wrap:wrap}
     else new IntersectionObserver((es) => { vis = es[0].isIntersecting; cancelAnimationFrame(qraf); if (vis) { lastT = 0; qraf = requestAnimationFrame(loop); } }).observe(stageEl);
     addEventListener('resize', () => { if (phase !== 'fly') { x = dir < 0 ? rightStop() : leftStop(); if (phase === 'call') x = dir < 0 ? leftStop() : rightStop(); qb.style.transform = 'translate(' + x + 'px,0px)'; } });
   }
+
+  // Network: live local time in each city
+  const tzs = document.querySelectorAll('.tz[data-tz]');
+  const tickTz = () => { for (const el of tzs) { try { el.textContent = new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: el.dataset.tz }); } catch (e) { el.textContent = ''; } } };
+  tickTz(); setInterval(tickTz, 20000);
 
   // Cursor spotlight
   const spot = document.querySelector('.spot');
