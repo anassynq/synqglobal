@@ -54,6 +54,13 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .btn.gbtn:hover,.gbtn:hover{background:linear-gradient(160deg,#FFFFFF 0%,#EBEBEE 55%,#D9D9DF 100%);transform:translateY(-1px)}
 .btn{background:linear-gradient(120deg,#D3121A 0%,#E31B23 35%,#FF4A1C 75%,#FF8A00 100%);background-size:160% 100%;background-position:0% 50%;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(90,0,0,.22),0 10px 24px -10px rgba(227,27,35,.65);transition:background-position .35s ease,transform .2s,box-shadow .2s}
 .btn:hover{background:linear-gradient(120deg,#D3121A 0%,#E31B23 35%,#FF4A1C 75%,#FF8A00 100%);background-size:160% 100%;background-position:100% 50%;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(90,0,0,.22),0 14px 30px -10px rgba(255,74,28,.6)}
+.btn:not(.gbtn):not(.alt){position:relative;isolation:isolate;overflow:hidden;background:#B30E15}
+.btn:not(.gbtn):not(.alt)::before{content:"";position:absolute;inset:-160%;z-index:-2;background:conic-gradient(from 0deg,transparent 0 58%,rgba(255,255,255,.15) 66%,#FFD27A 74%,#FFFFFF 78%,#FF8A00 82%,transparent 90%);animation:spin 3s linear infinite}
+.btn:not(.gbtn):not(.alt)::after{content:"";position:absolute;inset:2px;border-radius:inherit;z-index:-1;background:linear-gradient(120deg,#D3121A 0%,#E31B23 35%,#FF4A1C 75%,#FF8A00 100%);background-size:160% 100%;background-position:0% 50%;transition:background-position .35s ease}
+.btn:not(.gbtn):not(.alt):hover{background:#B30E15}
+.btn:not(.gbtn):not(.alt):hover::after{background-position:100% 50%}
+.btn:not(.gbtn):not(.alt):hover::before{animation-duration:1.4s}
+@keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:600px){
 .band{padding:56px 0}
 .hero h1{font-size:clamp(36px,10.5vw,44px)}
