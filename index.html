@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B0B0D">
 <title>SYNQ: AI automation, landing page, ads and UGC for $1,947 a month</title>
-<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), a section introducing Q, the AI agent, with an animated robot that walks between leads and calls them, a four-step card, an AI command center with an animated neural network and a streaming automation log, a glowing perspective grid behind the hero, futuristic icon tiles with spinning light rings, results numbers that count up, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
+<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), a section introducing Q, the AI agent, with an animated robot that walks across a night city scene with a moon, a ticking clock and live call counters, calling leads, a four-step card, an AI command center with an animated neural network and a streaming automation log, a glowing perspective grid behind the hero, futuristic icon tiles with spinning light rings, results numbers that count up, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
 <meta name="description" content="One package for US businesses: AI automation setup, a CRO-optimized landing page, paid ads on one platform and UGC creatives for your first month. $1,947 a month. Led by Sarosh Waiz: 20+ years, $200M+ ad spend managed.">
 <meta property="og:title" content="AI automation + ads + landing page + UGC for $1,947/month | SYNQ">
 <meta property="og:description" content="One done-for-you growth package for US businesses. UGC creatives included in month one.">
@@ -215,15 +215,42 @@ h2{font-size:clamp(28px,8vw,36px)}
 .smp{font-size:12px;color:var(--mut);text-align:center;margin:10px 0 0}
 .flow{border-radius:28px;padding:clamp(22px,3vw,32px)}
 .qline{margin:14px 0 0;font:700 clamp(20px,2vw,24px)/1.3 "Inter Tight",sans-serif;color:#FFFFFF}
-.stage{grid-column:1/-1;order:3;position:relative;height:340px;border-radius:28px;overflow:hidden;margin-top:8px}
+.stage{grid-column:1/-1;order:-1;position:relative;height:400px;border-radius:28px;overflow:hidden;margin-top:8px}
+.sky{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 8% 22%,#fff,transparent),radial-gradient(1px 1px at 18% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 27% 30%,#fff,transparent),radial-gradient(1px 1px at 36% 16%,#fff,transparent),radial-gradient(1.5px 1.5px at 47% 26%,#fff,transparent),radial-gradient(1px 1px at 58% 10%,#fff,transparent),radial-gradient(1.5px 1.5px at 66% 34%,#fff,transparent),radial-gradient(1px 1px at 74% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 83% 28%,#fff,transparent),radial-gradient(1px 1px at 92% 14%,#fff,transparent),radial-gradient(1px 1px at 12% 40%,#fff,transparent),radial-gradient(1px 1px at 52% 42%,#fff,transparent),radial-gradient(1px 1px at 88% 44%,#fff,transparent);opacity:.55;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.25}}
+.moon{position:absolute;top:22px;left:50%;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFFFFF,#E4E4E8 60%,#B8B8C0);box-shadow:0 0 30px rgba(255,255,255,.35),0 0 80px rgba(255,255,255,.12)}
+.moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 70% 60%,rgba(0,0,0,.12) 0 6px,transparent 7px),radial-gradient(circle at 40% 70%,rgba(0,0,0,.1) 0 4px,transparent 5px)}
+.city{position:absolute;left:0;right:0;bottom:46px;width:100%;height:120px;pointer-events:none}
+.city .bld{fill:#1A1A1E;opacity:.9}
+.city .win{fill:#FFD27A;opacity:.15}
+.city .w1{animation:flick 3.1s infinite}.city .w2{animation:flick 4.7s infinite .8s}.city .w3{animation:flick 5.3s infinite 1.6s}.city .w4{animation:flick 6.1s infinite .3s}.city .w5{opacity:.55}
+@keyframes flick{0%,40%{opacity:.12}45%,80%{opacity:.75}85%,100%{opacity:.12}}
+.hud{position:absolute;top:16px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none}
+.clock{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1)}
+.clock svg{width:22px;height:22px;fill:#FFD27A}
+.clock b{display:block;font:800 20px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;color:#fff}
+.clock small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.zz{margin-left:6px;color:#FFD27A;letter-spacing:2px;display:inline-block;animation:zz 2.4s ease-in-out infinite}
+@keyframes zz{0%{opacity:0;transform:translateY(4px)}50%{opacity:1}100%{opacity:0;transform:translateY(-6px)}}
+.stats{display:flex;gap:6px;padding:6px;border-radius:16px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1)}
+.stats div{padding:6px 12px;min-width:74px}.stats div+div{border-left:1px solid rgba(255,255,255,.08)}
+.stats b{display:block;font:800 20px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;color:#fff;transition:color .3s,transform .3s}
+.stats b.pop{color:#4ADE80;transform:scale(1.25)}
+.stats small{display:block;font-size:11px;color:var(--mut);margin-top:3px;white-space:nowrap}
+.queue{position:relative}.queue .dots{position:absolute;right:8px;top:8px;display:flex;gap:2px}.queue .dots i{width:4px;height:4px;border-radius:50%;background:#FF6B72;animation:blink 1s infinite}.queue .dots i:nth-child(2){animation-delay:.2s}.queue .dots i:nth-child(3){animation-delay:.4s}
+.beam{position:absolute;height:3px;bottom:150px;left:0;width:0;opacity:0;border-radius:3px;background:repeating-linear-gradient(90deg,#FF2D36 0 10px,transparent 10px 18px);box-shadow:0 0 12px rgba(255,45,54,.8);animation:beam .5s linear infinite;transition:opacity .25s;pointer-events:none}
+.beam.on{opacity:1}
+@keyframes beam{to{background-position:18px 0}}
+.plus{position:absolute;bottom:150px;padding:6px 12px;border-radius:999px;background:#4ADE80;color:#052E16;font:800 13px Inter,sans-serif;pointer-events:none;animation:rise 1.8s ease-out forwards;white-space:nowrap}
+@keyframes rise{0%{opacity:0;transform:translateY(10px) scale(.8)}20%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-70px)}}
 .stage .floor{position:absolute;left:0;right:0;bottom:46px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,107,114,.55),transparent)}
 .stage .floor::after{content:"";position:absolute;inset:0 0 -40px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 60px);-webkit-mask:linear-gradient(180deg,#000,transparent);mask:linear-gradient(180deg,#000,transparent)}
 .stg{position:absolute;left:0;right:0;bottom:12px;margin:0;text-align:center;font-size:12px;color:var(--mut)}
 .client{position:absolute;bottom:58px;display:grid;justify-items:center;gap:2px;width:110px;text-align:center}
 .client.cl{left:clamp(12px,3vw,40px)}.client.cr{right:clamp(12px,3vw,40px)}
-.client .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:background .3s,border-color .3s,box-shadow .3s}
+.client .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#141416;border:1px solid rgba(255,255,255,.14);transition:background .3s,border-color .3s,box-shadow .3s}
 .client .av svg{width:26px;height:26px;fill:none;stroke:#D4D4D8;stroke-width:1.8}
-.client b{font-size:14px}.client small{font-size:12px;color:var(--mut)}
+.client b{font-size:14px;text-shadow:0 2px 8px #000}.client small{text-shadow:0 2px 8px #000}.client small{font-size:12px;color:var(--mut)}
 .client.ring .av{background:rgba(255,45,54,.25);border-color:#FF2D36;box-shadow:0 0 0 6px rgba(255,45,54,.15),0 0 24px rgba(255,45,54,.6);animation:shake .5s ease-in-out infinite}
 .client.done .av{background:rgba(74,222,128,.18);border-color:#4ADE80;box-shadow:0 0 0 6px rgba(74,222,128,.12)}
 .client.done small{color:#4ADE80}
@@ -248,7 +275,7 @@ h2{font-size:clamp(28px,8vw,36px)}
 .bub::after{content:"";position:absolute;top:100%;left:50%;margin-left:-7px;border:7px solid transparent;border-top-color:#FFFFFF}
 .bub.on{opacity:1;transform:translate(-50%,0)}
 .bub.ok{background:#4ADE80;color:#052E16}.bub.ok::after{border-top-color:#4ADE80}
-@media(max-width:600px){.stage{height:340px}.stage .floor{bottom:60px}.qbot{bottom:54px!important}.client{bottom:72px}.stg{font-size:11px;padding:0 14px}.client{width:84px}.client .av{width:44px;height:44px}.qbot{width:92px;height:130px}.bub{min-width:140px;max-width:180px;font-size:12px}}
+@media(max-width:600px){.hud{flex-direction:column;align-items:stretch;left:12px;right:12px;top:12px}.clock{align-self:flex-start;padding:8px 12px}.clock b{font-size:17px}.stats{justify-content:space-between}.stats div{min-width:0;padding:5px 8px}.stats b{font-size:17px}.moon{display:none}.city{height:90px;bottom:60px}.beam{bottom:140px}.plus{bottom:140px}.stage{height:420px}.stage .floor{bottom:60px}.qbot{bottom:54px!important}.client{bottom:72px}.stg{font-size:11px;padding:0 14px}.client{width:84px}.client .av{width:44px;height:44px}.qbot{width:92px;height:130px}.bub{min-width:140px;max-width:180px;font-size:12px}}
 .fh{display:grid;gap:8px;margin-bottom:18px}.fh strong{font:700 20px/1.25 "Inter Tight",sans-serif}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#4ADE80}
 .live i{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.18);animation:blink 1.6s infinite}
@@ -269,6 +296,13 @@ h2{font-size:clamp(28px,8vw,36px)}
 </div>
 
 <div class="stage glass rv" aria-label="Animation: Q, the AI agent, walking between new leads and calling each one to book an appointment">
+<div class="sky" aria-hidden="true"><span class="moon"></span></div>
+<svg class="city" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><g class="bld"><rect x="0" y="62" width="46" height="58" /><rect x="50" y="34" width="34" height="86" /><rect x="88" y="76" width="52" height="44" /><rect x="144" y="16" width="28" height="104" /><rect x="176" y="50" width="60" height="70" /><rect x="240" y="68" width="40" height="52" /><rect x="284" y="24" width="30" height="96" /><rect x="318" y="58" width="58" height="62" /><rect x="380" y="2" width="36" height="118" /><rect x="420" y="72" width="50" height="48" /><rect x="474" y="40" width="32" height="80" /><rect x="510" y="62" width="64" height="58" /><rect x="578" y="20" width="30" height="100" /><rect x="612" y="54" width="48" height="66" /><rect x="664" y="78" width="36" height="42" /><rect x="704" y="30" width="56" height="90" /><rect x="764" y="66" width="30" height="54" /><rect x="798" y="10" width="46" height="110" /><rect x="848" y="60" width="40" height="60" /><rect x="892" y="44" width="58" height="76" /><rect x="954" y="74" width="30" height="46" /><rect x="988" y="24" width="52" height="96" /><rect x="1044" y="56" width="38" height="64" /><rect x="1086" y="70" width="60" height="50" /><rect x="1150" y="32" width="34" height="88" /><rect x="1188" y="62" width="50" height="58" /><rect x="1242" y="16" width="40" height="104" /><rect x="1286" y="58" width="58" height="62" /><rect x="1348" y="40" width="36" height="80" /><rect x="1388" y="70" width="52" height="50" /></g><g><rect class="win w1" x="60" y="52" width="5" height="6" /><rect class="win w2" x="70" y="64" width="5" height="6" /><rect class="win w3" x="156" y="30" width="5" height="6" /><rect class="win w4" x="164" y="44" width="5" height="6" /><rect class="win w5" x="156" y="58" width="5" height="6" /><rect class="win w1" x="192" y="62" width="5" height="6" /><rect class="win w2" x="204" y="74" width="5" height="6" /><rect class="win w3" x="296" y="40" width="5" height="6" /><rect class="win w4" x="304" y="56" width="5" height="6" /><rect class="win w5" x="392" y="16" width="5" height="6" /><rect class="win w1" x="400" y="30" width="5" height="6" /><rect class="win w2" x="392" y="44" width="5" height="6" /><rect class="win w3" x="486" y="54" width="5" height="6" /><rect class="win w4" x="590" y="34" width="5" height="6" /><rect class="win w5" x="598" y="50" width="5" height="6" /><rect class="win w1" x="720" y="46" width="5" height="6" /><rect class="win w2" x="732" y="60" width="5" height="6" /><rect class="win w3" x="812" y="22" width="5" height="6" /><rect class="win w4" x="820" y="38" width="5" height="6" /><rect class="win w5" x="812" y="54" width="5" height="6" /><rect class="win w1" x="1000" y="40" width="5" height="6" /><rect class="win w2" x="1010" y="54" width="5" height="6" /><rect class="win w3" x="1160" y="48" width="5" height="6" /><rect class="win w4" x="1254" y="30" width="5" height="6" /><rect class="win w5" x="1262" y="46" width="5" height="6" /><rect class="win w1" x="1360" y="56" width="5" height="6" /><rect class="win w2" x="530" y="74" width="5" height="6" /><rect class="win w3" x="906" y="58" width="5" height="6" /><rect class="win w4" x="632" y="70" width="5" height="6" /><rect class="win w5" x="336" y="72" width="5" height="6" /></g></svg>
+<div class="hud" aria-hidden="true">
+<div class="clock"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><div><b id="qclock">2:14 AM</b><small>You're asleep<span class="zz">z z z</span></small></div></div>
+<div class="stats"><div><b id="qcalls">0</b><small>calls tonight</small></div><div><b id="qbooked">0</b><small>booked</small></div><div class="queue"><b id="qqueue">3</b><small>in queue</small><span class="dots"><i></i><i></i><i></i></span></div></div>
+</div>
+<div class="beam" id="qbeam" aria-hidden="true"></div>
 <div class="client cl" id="clL"><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><b id="clLn">Sarah</b><small>New lead</small><i class="ringer"></i></div>
 <div class="client cr" id="clR"><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><b id="clRn">Mike</b><small>New lead</small><i class="ringer"></i></div>
 <div class="floor"></div>
@@ -762,14 +796,21 @@ footer a{color:var(--mut)}footer nav{display:flex;gap:18px;flex-wrap:wrap}
     let pi = 0, x = 0, dir = -1, phase = 'walk', tPhase = 0, lastT = 0, vis = false, qraf = 0;
     const W = () => stageEl.clientWidth, QW = () => qb.clientWidth;
     const leftStop = () => (L.offsetLeft + L.offsetWidth + 6), rightStop = () => (Rr.offsetLeft - QW() - 6);
+    const clockEl = document.getElementById('qclock'), callsEl = document.getElementById('qcalls'), bookedEl = document.getElementById('qbooked'), queueEl = document.getElementById('qqueue'), beam = document.getElementById('qbeam');
+    let mins = 2 * 60 + 14, calls = 0, booked = 0;
+    const tickClock = () => { mins = (mins + 1) % (24 * 60); if (mins > 5 * 60 + 59 && mins < 23 * 60) mins = 60; const h = Math.floor(mins / 60), m = mins % 60, h12 = ((h + 11) % 12) + 1; clockEl.textContent = h12 + ':' + String(m).padStart(2, '0') + (h < 12 ? ' AM' : ' PM'); };
+    setInterval(() => { if (vis && !reduce) tickClock(); }, 900);
+    const pop = (el, v) => { el.textContent = v; el.classList.add('pop'); setTimeout(() => el.classList.remove('pop'), 450); };
+    const beamTo = (cl) => { const qx = x + QW() / 2, cx2 = cl.offsetLeft + cl.offsetWidth / 2; const l = Math.min(qx, cx2) + 30, r = Math.max(qx, cx2) - 30; beam.style.left = l + 'px'; beam.style.width = Math.max(0, r - l) + 'px'; beam.classList.add('on'); };
+    const plusAt = (cl) => { const d = document.createElement('div'); d.className = 'plus'; d.textContent = '+1 booking'; d.style.left = (cl.offsetLeft + cl.offsetWidth / 2 - 44) + 'px'; stageEl.appendChild(d); setTimeout(() => d.remove(), 1900); };
     const say = (t, ok) => { bub.textContent = t; bub.classList.toggle('ok', !!ok); bub.classList.add('on'); };
     const hush = () => bub.classList.remove('on');
     const place = () => { qb.style.transform = 'translateX(' + x + 'px)'; qb.classList.toggle('left', dir < 0); };
     x = rightStop(); Ln.textContent = people[0][0]; Rn.textContent = people[1][0]; place();
     const seq = (cl, p) => [
-      [0, () => { qb.classList.remove('walk'); qb.classList.add('call'); cl.classList.add('ring'); say('Calling ' + p[0] + '…'); }],
+      [0, () => { qb.classList.remove('walk'); qb.classList.add('call'); cl.classList.add('ring'); say('Calling ' + p[0] + '…'); beamTo(cl); pop(callsEl, ++calls); pop(queueEl, Math.max(1, 2 + Math.floor(Math.random() * 4))); }],
       [1300, () => { cl.classList.remove('ring'); say('Hi ' + p[0] + ', it\u2019s Q from ' + p[1] + '. Can I book you in?'); }],
-      [3300, () => { qb.classList.remove('call'); cl.classList.add('done'); cl.querySelector('small').textContent = 'Booked'; say('\u2713 Booked · ' + p[2], true); }],
+      [3300, () => { qb.classList.remove('call'); beam.classList.remove('on'); cl.classList.add('done'); cl.querySelector('small').textContent = 'Booked'; say('\u2713 Booked · ' + p[2], true); pop(bookedEl, ++booked); plusAt(cl); }],
       [4800, () => { hush(); }]
     ];
     let steps = [], si = 0;
