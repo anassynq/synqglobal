@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B0B0D">
 <title>SYNQ: AI automation, landing page, ads and UGC for $1,947 a month</title>
-<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), a four-step card showing how the AI agent handles a lead, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
+<meta name="claude:search" content="A short, light lead-generation landing page for SYNQ, with an About us section and founder photo, with an iOS-style liquid-glass look in a dark Midnight glow theme: near-black with a soft red glow, dark glass panels and red-to-orange gradient buttons, in dark mode only. Red particles drift and gather into the SYNQ name in the hero, then the page shows services, real Salwa ad results, why SYNQ with a 3-month results plan, an about us section, a separate founder profile, with leads and cost per lead by audience, the $1,947 a month package for US businesses (AI automation setup, CRO landing page, paid ads on one platform, first-month UGC creatives), a four-step card showing how the AI agent handles a lead, an AI command center with an animated neural network and a streaming automation log, a glowing perspective grid behind the hero, real client results, the founder, three questions and a short booking form. It resembles a minimal agency offer page.">
 <meta name="description" content="One package for US businesses: AI automation setup, a CRO-optimized landing page, paid ads on one platform and UGC creatives for your first month. $1,947 a month. Led by Sarosh Waiz: 20+ years, $200M+ ad spend managed.">
 <meta property="og:title" content="AI automation + ads + landing page + UGC for $1,947/month | SYNQ">
 <meta property="og:description" content="One done-for-you growth package for US businesses. UGC creatives included in month one.">
@@ -69,12 +69,19 @@ h2{font-size:clamp(28px,8vw,36px)}
 .facts b{font-size:18px}.facts span{font-size:12px}
 .chips span{font-size:13px;padding:7px 12px}
 }
+.spot{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(255,45,54,.16),rgba(255,45,54,0) 65%);transform:translate(-999px,-999px);transition:opacity .3s}
+@media(hover:none){.spot{display:none}}
+.hero::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-4%;height:55%;pointer-events:none;z-index:-1;background-image:linear-gradient(rgba(255,45,54,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(255,45,54,.28) 1px,transparent 1px);background-size:64px 64px;transform:perspective(520px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(180deg,transparent,#000 45%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 45%,#000 70%,transparent);animation:gridmove 6s linear infinite;opacity:.55}
+@keyframes gridmove{to{background-position:0 64px,0 0}}
+.hero::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,45,54,.9),transparent);animation:scan 5s ease-in-out infinite;opacity:.6}
+@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(min(680px,86vh))}100%{transform:translateY(0)}}
 @media (prefers-reduced-transparency:reduce){.glass,.gbtn{background:#1C1C20;-webkit-backdrop-filter:none;backdrop-filter:none}}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div class="spot" aria-hidden="true"></div>
 <div class="amb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lgf" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="n" stdDeviation="2" result="nb"/><feDisplacementMap in="SourceGraphic" in2="nb" scale="38" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 
@@ -89,12 +96,12 @@ h2{font-size:clamp(28px,8vw,36px)}
 </style>
 <header class="top"><div class="w glass lens">
 <a class="logo" href="#" aria-label="SYNQ home">SYNQ<span>.</span></a>
-<nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#results">Results</a><a href="#why">Why SYNQ</a><a href="#about">About</a><a href="#founder">Founder</a></nav>
+<nav class="nav" aria-label="Main"><a href="#ai-core">AI</a><a href="#services">Services</a><a href="#results">Results</a><a href="#why">Why SYNQ</a><a href="#about">About</a><a href="#founder">Founder</a></nav>
 <a class="btn" href="#book">Book free call</a>
 </div></header>
 
 <style>
-.hero{position:relative;overflow:hidden}
+.hero{position:relative;overflow:hidden;isolation:isolate}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:center;min-height:min(680px,86vh);padding-top:24px;padding-bottom:56px}
 .hero h1{font-size:clamp(42px,6vw,78px)}
 .hero p{font-size:clamp(18px,1.5vw,20px);margin:22px 0 30px;max-width:520px}
@@ -227,6 +234,40 @@ h2{font-size:clamp(28px,8vw,36px)}
 </ol>
 </div>
 </div>
+</div></section>
+
+<style>
+.core .hdr{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.cc{margin-top:36px;border-radius:30px;padding:clamp(16px,2.4vw,26px);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px}
+.net{position:relative;min-height:400px;border-radius:22px;background:radial-gradient(60% 70% at 50% 50%,rgba(255,45,54,.12),rgba(0,0,0,0) 70%),rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.07);overflow:hidden}
+.net canvas{position:absolute;inset:0;width:100%;height:100%}
+.con{border-radius:22px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;min-height:400px;overflow:hidden}
+.con .bar2{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.07);font:600 13px Inter,sans-serif;color:var(--mut)}
+.con .bar2 i{width:10px;height:10px;border-radius:50%;background:#3A3A40}.con .bar2 i:first-child{background:#FF2D36}
+.con .bar2 span{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:#4ADE80}
+.con .bar2 span::before{content:"";width:7px;height:7px;border-radius:50%;background:#4ADE80;animation:blink 1.4s infinite}
+.log{flex:1;padding:14px 16px;font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#D4D4D8;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:msg .3s ease both}
+.log .t{color:#71717A}.log .ok{color:#4ADE80}.log .ai{color:#FF5A62}
+.log .cur::after{content:"_";color:#FF2D36;animation:blink 1s infinite}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.07)}
+.mets div{padding:12px 16px}.mets div+div{border-left:1px solid rgba(255,255,255,.07)}
+.mets b{display:block;font:800 22px/1 "Inter Tight",sans-serif;color:#fff;font-variant-numeric:tabular-nums}.mets span{display:block;margin-top:4px;font-size:12px;line-height:1.3;color:var(--mut)}
+.simn{font-size:12px;color:var(--mut);margin:12px 0 0}
+@media(max-width:900px){.cc{grid-template-columns:minmax(0,1fr)}.net{min-height:320px}.con{min-height:300px}}
+@media(max-width:520px){.log{font-size:12px}.mets b{font-size:18px}}
+</style>
+<section class="band core" id="ai-core"><div class="w">
+<div class="hdr rv"><h2>Your AI <b>command center.</b></h2><p class="mut" style="margin:0;max-width:440px">Every lead from every channel flows into one AI core that replies, qualifies, books and follows up, all on its own, around the clock.</p></div>
+<div class="cc glass rv">
+<div class="net" aria-hidden="true"><canvas id="nn"></canvas></div>
+<div class="con" role="img" aria-label="An automation console showing leads being replied to, qualified and booked automatically">
+<div class="bar2"><i></i><i></i><i></i>synq-ai · automation log<span>Live</span></div>
+<div class="log" id="log"></div>
+<div class="mets"><div><b id="mL">0</b><span>leads handled</span></div><div><b id="mB">0</b><span>calls booked</span></div><div><b>24/7</b><span>always on</span></div></div>
+</div>
+</div>
+<p class="simn rv">Simulation showing how the automation works. Business names and numbers are examples.</p>
 </div></section>
 
 <style>
@@ -605,6 +646,135 @@ footer a{color:var(--mut)}footer nav{display:flex;gap:18px;flex-wrap:wrap}
   const ro = new ResizeObserver(() => start()); ro.observe(cv);
   const vo = new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible && !reduce) { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); } }); vo.observe(cv);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+
+  // Cursor spotlight
+  const spot = document.querySelector('.spot');
+  if (spot && matchMedia('(hover: hover)').matches && !reduce) {
+    let sx = -999, sy = -999, tx2 = -999, ty2 = -999;
+    addEventListener('pointermove', (e) => { tx2 = e.clientX; ty2 = e.clientY; }, { passive: true });
+    const sp = () => { sx += (tx2 - sx) * .12; sy += (ty2 - sy) * .12; spot.style.transform = 'translate(' + sx + 'px,' + sy + 'px)'; requestAnimationFrame(sp); };
+    requestAnimationFrame(sp);
+  }
+
+  // Headline decode effect
+  const hb = document.querySelector('.hero h1 b');
+  if (hb && !reduce) {
+    const final = hb.textContent, chars = '01ABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*<>/';
+    let fr = 0;
+    const tick = () => {
+      fr++;
+      const done = Math.floor(fr / 2);
+      hb.textContent = final.split('').map((c, i) => (c === ' ' || i < done) ? c : chars[Math.floor(Math.random() * chars.length)]).join('');
+      if (done < final.length) setTimeout(tick, 32); else hb.textContent = final;
+    };
+    setTimeout(tick, 650);
+  }
+
+  // Neural network: channels -> AI core -> outcomes
+  const nn = document.getElementById('nn');
+  if (nn) {
+    const g = nn.getContext('2d');
+    const ins = ['Meta ads', 'Google ads', 'TikTok', 'Website', 'Missed call'];
+    const outs = ['Instant reply', 'Qualified', 'Call booked', 'CRM updated'];
+    let NW = 0, NH = 0, nodes = [], links = [], pulses = [], nvis = false, nraf = 0, last = 0;
+    const lay = () => {
+      const d = Math.min(2, devicePixelRatio || 1); NW = nn.clientWidth; NH = nn.clientHeight; if (!NW || !NH) return;
+      nn.width = NW * d; nn.height = NH * d; g.setTransform(d, 0, 0, d, 0, 0);
+      const small = NW < 520, padX = small ? 16 : 26, cxN = NW / 2, cyN = NH / 2;
+      nodes = []; links = [];
+      const inN = ins.map((t, i) => ({ t, x: padX + (small ? 6 : 10), y: NH * (i + 1) / (ins.length + 1), side: 'l' }));
+      const hid = [0, 1, 2].map((i) => ({ t: '', x: NW * .32, y: NH * (i + 1.2) / 4.4, hid: 1 })).concat([0, 1, 2].map((i) => ({ t: '', x: NW * .68, y: NH * (i + 1.2) / 4.4, hid: 1 })));
+      const core = { t: 'SYNQ AI', x: cxN, y: cyN, core: 1 };
+      const outN = outs.map((t, i) => ({ t, x: NW - padX - (small ? 6 : 10), y: NH * (i + 1) / (outs.length + 1), side: 'r' }));
+      nodes = inN.concat(hid, [core], outN);
+      const L = hid.slice(0, 3), Rr = hid.slice(3);
+      for (const a of inN) for (const h of L) links.push([a, h]);
+      for (const h of L) links.push([h, core]);
+      for (const h of Rr) links.push([core, h]);
+      for (const h of Rr) for (const o of outN) links.push([h, o]);
+      nodes.small = small;
+    };
+    const spawn = () => {
+      const start = links.filter((l) => l[0].side === 'l');
+      const l1 = start[Math.floor(Math.random() * start.length)];
+      pulses.push({ path: [l1, links.find((l) => l[0] === l1[1] && l[1].core), null, null], seg: 0, t: 0 });
+    };
+    const ndraw = (now) => {
+      const dt = Math.min(50, now - (last || now)); last = now;
+      g.clearRect(0, 0, NW, NH);
+      const tt = now / 1000;
+      g.lineWidth = 1;
+      for (const [a, b] of links) { g.strokeStyle = 'rgba(255,255,255,.07)'; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); }
+      if (!reduce && Math.random() < dt / 260) spawn();
+      for (const p of pulses) {
+        if (!p.path[2]) { const outsL = links.filter((l) => l[0].core); p.path[2] = outsL[Math.floor(Math.random() * outsL.length)]; const fin = links.filter((l) => l[0] === p.path[2][1]); p.path[3] = fin[Math.floor(Math.random() * fin.length)]; }
+        p.t += dt / 520;
+        if (p.t >= 1) { p.t = 0; p.seg++; if (p.seg === 4) { p.done = 1; p.path[3][1].flash = 1; continue; } if (p.seg === 2) p.path[1][1].flash = 1; }
+        const [a, b] = p.path[p.seg]; const x = a.x + (b.x - a.x) * p.t, y = a.y + (b.y - a.y) * p.t;
+        const gr = g.createLinearGradient(a.x, a.y, x, y); gr.addColorStop(0, 'rgba(255,45,54,0)'); gr.addColorStop(1, 'rgba(255,45,54,.85)');
+        g.strokeStyle = gr; g.lineWidth = 2; g.beginPath(); g.moveTo(a.x + (b.x - a.x) * Math.max(0, p.t - .35), a.y + (b.y - a.y) * Math.max(0, p.t - .35)); g.lineTo(x, y); g.stroke();
+        g.fillStyle = '#FF5A62'; g.beginPath(); g.arc(x, y, 3, 0, 6.283); g.fill();
+      }
+      pulses = pulses.filter((p) => !p.done);
+      for (const n of nodes) {
+        n.flash = Math.max(0, (n.flash || 0) - dt / 600);
+        if (n.core) {
+          const r = nodes.small ? 34 : 44, pul = 1 + Math.sin(tt * 2.2) * .06 + (n.flash || 0) * .15;
+          const rg = g.createRadialGradient(n.x, n.y, 4, n.x, n.y, r * 2.4 * pul); rg.addColorStop(0, 'rgba(255,45,54,.55)'); rg.addColorStop(1, 'rgba(255,45,54,0)');
+          g.fillStyle = rg; g.beginPath(); g.arc(n.x, n.y, r * 2.4 * pul, 0, 6.283); g.fill();
+          for (let k = 0; k < 2; k++) { g.strokeStyle = 'rgba(255,90,98,' + (.5 - k * .2) + ')'; g.lineWidth = 1.2; g.beginPath(); g.ellipse(n.x, n.y, r * (1.35 + k * .35), r * (.55 + k * .15), tt * (k ? -.6 : .8), 0, 6.283); g.stroke(); }
+          const cg = g.createLinearGradient(n.x - r, n.y - r, n.x + r, n.y + r); cg.addColorStop(0, '#FF3B44'); cg.addColorStop(1, '#9E0F15');
+          g.fillStyle = cg; g.beginPath(); g.arc(n.x, n.y, r * pul, 0, 6.283); g.fill();
+          g.fillStyle = '#fff'; g.font = '800 ' + (nodes.small ? 12 : 14) + 'px "Inter Tight", Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n.t, n.x, n.y);
+        } else if (n.hid) {
+          g.fillStyle = 'rgba(255,255,255,' + (.18 + n.flash * .6) + ')'; g.beginPath(); g.arc(n.x, n.y, 4 + n.flash * 3, 0, 6.283); g.fill();
+        } else {
+          const lit = n.flash || 0;
+          g.fillStyle = lit ? 'rgba(255,45,54,' + (.35 + lit * .65) + ')' : 'rgba(255,255,255,.14)';
+          g.beginPath(); g.arc(n.x, n.y, 6 + lit * 3, 0, 6.283); g.fill();
+          g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 1; g.stroke();
+          g.fillStyle = lit ? '#fff' : '#A1A1AA'; g.font = '600 ' + (nodes.small ? 11 : 12) + 'px Inter, sans-serif'; g.textBaseline = 'middle';
+          if (n.side === 'l') { g.textAlign = 'left'; g.fillText(n.t, n.x + 12, n.y - 14); } else { g.textAlign = 'right'; g.fillText(n.t, n.x - 12, n.y - 14); }
+        }
+      }
+      if (nvis && !reduce) nraf = requestAnimationFrame(ndraw);
+    };
+    new ResizeObserver(() => { lay(); if (reduce) ndraw(performance.now()); }).observe(nn);
+    new IntersectionObserver((es) => { nvis = es[0].isIntersecting; cancelAnimationFrame(nraf); if (nvis && !reduce) { last = 0; nraf = requestAnimationFrame(ndraw); } }).observe(nn);
+  }
+
+  // Automation console
+  const logEl = document.getElementById('log');
+  if (logEl) {
+    const biz = ['Bright Smile Dental', 'Summit Roofing', 'Glow Med Spa', 'Prime Homes', 'CoolAir HVAC', 'Peak Fitness'];
+    const src = ['Meta ad', 'Google ad', 'TikTok ad', 'website form', 'missed call'];
+    const steps = [
+      (b, s) => ['', 'New lead · ' + s + ' · ' + b],
+      () => ['ai', 'AI reply sent · personalized'],
+      () => ['ai', 'Qualifying · budget, timeline, location'],
+      () => ['ok', 'Qualified · hot lead'],
+      () => ['ok', 'Call booked · tomorrow 3:00 PM'],
+      () => ['', 'CRM updated · follow-up scheduled']
+    ];
+    let L = 0, B = 0, i = 0, cur = null, run = false;
+    const mL = document.getElementById('mL'), mB = document.getElementById('mB');
+    const stamp = () => { const d = new Date(); return [d.getHours(), d.getMinutes(), d.getSeconds()].map((n) => String(n).padStart(2, '0')).join(':'); };
+    const line = () => {
+      if (!run) return;
+      if (i % steps.length === 0) cur = [biz[Math.floor(Math.random() * biz.length)], src[Math.floor(Math.random() * src.length)]];
+      const [cls, txt] = steps[i % steps.length](cur[0], cur[1]);
+      const row = document.createElement('div');
+      const t = document.createElement('span'); t.className = 't'; t.textContent = stamp() + '  ';
+      const m = document.createElement('span'); if (cls) m.className = cls; m.textContent = (cls === 'ok' ? '✓ ' : cls === 'ai' ? '◆ ' : '▸ ') + txt;
+      row.append(t, m); logEl.querySelector('.cur')?.classList.remove('cur'); row.classList.add('cur'); logEl.appendChild(row);
+      while (logEl.children.length > 14) logEl.removeChild(logEl.firstChild);
+      if (i % steps.length === 0) { L++; mL.textContent = L; }
+      if (i % steps.length === 4) { B++; mB.textContent = B; }
+      i++;
+      setTimeout(line, i % steps.length === 0 ? 1400 : 650 + Math.random() * 500);
+    };
+    new IntersectionObserver((es) => { const v = es[0].isIntersecting; if (v && !run) { run = true; line(); } else if (!v) run = false; }).observe(logEl);
+  }
 
   // Keep UTM, gclid and fbclid for the visit
   const keys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid'];
